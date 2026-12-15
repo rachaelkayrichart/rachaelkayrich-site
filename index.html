@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rachael Kay Rich</title>
+<meta name="claude:search" content="A simple artist portfolio website that opens on a grid of artwork, with an about page and a contact page. Visitors browse the pieces, open them larger in a lightbox and read the artist's bio. It has a clean white background and Inter Tight type. Also known as an art portfolio site or artist homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#FFFFFF;--ink:#141414;--soft:#6E6E6E;--line:rgba(0,0,0,.12);--font:'Inter Tight';--case:none;--nm:400;--track:-.01em;--ns:1}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:16px/1.6 var(--font),system-ui,sans-serif;overflow-x:clip;background:var(--bg)}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.ph{display:flex;align-items:flex-end;justify-content:flex-start;padding:12px;border-radius:2px;color:rgba(255,255,255,.85);font-size:13px}
+.note{font-size:13px;color:var(--soft);text-align:center;margin:0 0 8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+
+<style>
+header{padding:28px 0 20px}
+header .wrap{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:10px 24px}
+.name{font-size:calc(clamp(24px,3.4vw,32px)*var(--ns));font-weight:var(--nm);text-transform:var(--case);text-decoration:none;letter-spacing:var(--track)}
+nav{display:flex;gap:22px}
+nav a{text-decoration:none;color:var(--soft);font-size:16px;padding:8px 0;border-bottom:1px solid transparent}
+nav a:hover,nav a[aria-current=page]{color:var(--ink);border-bottom-color:var(--ink)}
+</style>
+<header><div class="wrap">
+<a class="name" href="#work">Rachael Kay Rich</a>
+<nav aria-label="Main"><a href="#work">work</a><a href="#about">about</a><a href="#contact">contact</a></nav>
+</div></header>
+
+<main>
+
+<style>
+.view{display:none;padding:12px 0 72px}
+.view.on{display:block}
+.hero{display:block;margin:8px auto 0;max-width:980px}
+.hero img,.tile img{display:block;width:100%;height:auto;border-radius:2px}
+.cap{font-size:14px;color:var(--soft);margin:8px 0 0}
+.cap b{font-weight:500;color:var(--ink)}
+.col{max-width:760px;margin:64px auto 0;display:grid;gap:72px}
+.col figure{margin:0 auto}
+.more{display:inline-block;margin-top:72px;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:2px}
+</style>
+
+<style>
+.grid{columns:3 280px;column-gap:36px}
+.grid figure{break-inside:avoid;margin:0 0 44px}
+.tile{display:block;width:100%;border:0;padding:0;background:none;text-align:left;cursor:zoom-in}
+.tile .ph{width:100%;transition:transform .25s}
+.tile img{transition:transform .25s}
+.tile:hover .ph,.tile:hover img{transform:translateY(-3px)}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.1;font-weight:400;margin:8px 0 32px}
+</style>
+<section class="view" id="v-work" aria-label="Work">
+<div class="wrap"><p class="note">Titles and details are placeholders for now.</p><div class="grid" id="grid" style="margin-top:20px"></div></div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:48px;align-items:start}
+.about p{font-size:17px;max-width:62ch;margin:0 0 18px}
+.portrait{aspect-ratio:4/5;background:#D9C9A8;color:#5c5040}
+</style>
+<section class="view" id="v-about" aria-label="About">
+<div class="wrap"><h1>About</h1>
+<div class="about">
+<img src="images/portrait.jpg" alt="Rachael Kay Rich" style="display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:2px">
+<div>
+<p>Rachael is a South Florida native and self-taught artist whose work explores themes of adolescence, transition, and reflection. She uses light, shadow, and water to depict the ebb and flow of the Self as a living, changing ecosystem.</p>
+<p>Working with children is a constant source of creativity and inspiration for her art. Rachael is a second-year PhD student in FIU's Clinical Science Program in Child and Adolescent Psychology. She graduated summa cum laude from the University of Michigan Honors Program with a B.S. in Biopsychology, Cognition, and Neuroscience. Along the way, she also lived in Kolkata, India, as a Summer in South Asia (SiSA) Fellow, and worked in Harvard's Department of Psychology for four years.</p>
+</div>
+</div></div>
+</section>
+
+<style>
+.contact p{font-size:18px;margin:0 0 14px}
+.contact span{color:var(--soft);display:inline-block;width:6.5em}
+@media(max-width:600px){.contact span{display:block;width:auto;font-size:15px}.contact p{margin-bottom:18px}}
+.blank{border-bottom:1px dashed var(--soft);color:var(--soft)}
+</style>
+<section class="view contact" id="v-contact" aria-label="Contact">
+<div class="wrap"><h1>Contact</h1>
+<p>For inquiries, commissions, or just to say hello.</p>
+<p><span>Email</span><a href="mailto:rachaelkayrich@gmail.com">rachaelkayrich@gmail.com</a></p>
+<p><span>Instagram</span><a href="https://www.instagram.com/rachaelkayrich/">@rachaelkayrich</a></p>
+</div>
+</section>
+
+</main>
+
+<style>
+footer{padding:24px 0 40px;font-size:13px;color:var(--soft)}
+footer .wrap{border-top:1px solid var(--line);padding-top:20px}
+</style>
+<footer><div class="wrap">© 2026 Rachael Kay Rich</div></footer>
+
+<style>
+.lb{position:fixed;inset:0;background:var(--bg);display:none;z-index:10;padding:24px;grid-template-rows:auto 1fr auto;gap:12px}
+.lb.on{display:grid}
+.lb .top{display:flex;justify-content:flex-end}
+.lb .stage{display:flex;align-items:center;justify-content:center;gap:12px;min-height:0}
+.lb .ph{height:100%;max-height:72vh;max-width:min(82vw,900px)}
+.lb .cap{text-align:center;font-size:15px}
+.ib{background:none;border:1px solid var(--line);border-radius:50%;width:44px;height:44px;cursor:pointer;font-size:18px;flex:none}
+.ib:hover{border-color:var(--ink)}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Artwork viewer">
+<div class="top"><button class="ib" id="lb-x" aria-label="Close">✕</button></div>
+<div class="stage"><button class="ib" id="lb-p" aria-label="Previous">←</button><div class="ph" id="lb-img"></div><button class="ib" id="lb-n" aria-label="Next">→</button></div>
+<p class="cap" id="lb-cap"></p>
+</div>
+
+<script>
+{
+const works=[
+{t:'Title of piece',m:'Medium',s:'size',y:'year',r:'913/568',src:'images/main.jpg'},
+{t:'Title of piece',m:'Medium',s:'size',y:'year',r:'790/628',src:'images/teal.jpg',w:'100%'},
+{t:'Title of piece',m:'Medium',s:'size',y:'year',r:'674/1020',src:'images/wax.jpg',w:'58%'},
+{t:'Title of piece',m:'Medium',s:'size',y:'year',r:'935/689',src:'images/pool.jpg',w:'90%'},
+{t:'Title of piece',m:'Medium',s:'size',y:'year',r:'702/947',src:'images/wood.jpg',w:'62%'},
+{t:'Title of piece',m:'Watercolor pencil on wood',s:'size',y:'year',r:'1206/788',src:'images/fish.jpg'}
+];
+const cap=w=>`<b>${w.t}</b>, ${w.y}<br>${w.m}, ${w.s}`;
+const box=(w,i)=>w.src?`<img src="${w.src}" alt="${w.t}" style="aspect-ratio:${w.r}">`:`<div class="ph" style="background:${w.c};aspect-ratio:${w.r}">${i+1}</div>`;
+const $=id=>document.getElementById(id);
+
+
+$('grid').innerHTML=works.map((w,i)=>`<figure><button class="tile" data-i="${i}">${box(w,i)}</button><figcaption class="cap">${cap(w)}</figcaption></figure>`).join('');
+document.addEventListener('click',e=>{const b=e.target.closest('.tile');if(b)open(+b.dataset.i)});
+
+let cur=0,last=null;
+function show(){const w=works[cur];const im=$('lb-img');im.style.aspectRatio=w.r;if(w.src){im.style.background='none';im.style.padding='0';im.innerHTML=`<img src="${w.src}" alt="${w.t}" style="width:100%;height:100%;object-fit:contain">`}else{im.style.background=w.c;im.style.padding='';im.textContent=cur+1}$('lb-cap').innerHTML=cap(w)}
+function open(i){last=document.activeElement;cur=i;show();$('lb').classList.add('on');$('lb-x').focus()}
+function close(){$('lb').classList.remove('on');if(last)last.focus()}
+const step=d=>{cur=(cur+d+works.length)%works.length;show()};
+$('lb-x').onclick=close;$('lb-p').onclick=()=>step(-1);$('lb-n').onclick=()=>step(1);
+$('lb').addEventListener('click',e=>{if(e.target.id==='lb')close()});
+document.addEventListener('keydown',e=>{if(!$('lb').classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+
+
+const views=['work','about','contact'];
+function route(){const h=location.hash.slice(1);const v=views.includes(h)?h:'work';views.forEach(n=>$('v-'+n).classList.toggle('on',n===v));document.querySelectorAll('nav a').forEach(l=>{if(l.getAttribute('href')==='#'+v)l.setAttribute('aria-current','page');else l.removeAttribute('aria-current')});window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
